@@ -1,0 +1,37 @@
+.agents/
+
+# IDE user settings and logs
+.vscode/
+*.log
+*.lock
+
+# STM32CubeMX local metadata backups
+*.bak
+
+# Keil user-specific files
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+
+# Keil debug / generated config
+MDK-ARM/DebugConfig/
+
+# Common build outputs
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.hex
+*.htm
+*.dep
+*.lnp
+*.lst
+
+# Keil output directory contents
+MDK-ARM/test01_gateway_project/
+
+# Keep project files and required startup sources
+!MDK-ARM/*.uvprojx
+!MDK-ARM/startup_stm32f103xb.s
+!MDK-ARM/RTE/
+!MDK-ARM/RTE/**/*
